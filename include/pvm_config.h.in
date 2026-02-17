@@ -1,0 +1,51 @@
+#ifndef _PVM_CONFIG_H_
+#define _PVM_CONFIG_H_
+
+#define PVM_VERSION_MAJOR @PROJECT_VERSION_MAJOR@
+#define PVM_VERSION_MINOR @PROJECT_VERSION_MINOR@
+#define PVM_VERSION_PATCH @PROJECT_VERSION_PATCH@
+#define PVM_VERSION_STRING "@PROJECT_VERSION@"
+
+#cmakedefine HAVE_UNISTD_H 1
+#cmakedefine HAVE_STDLIB_H 1
+#cmakedefine HAVE_STRING_H 1
+#cmakedefine HAVE_STRINGS_H 1
+#cmakedefine HAVE_SYS_TIME_H 1
+#cmakedefine HAVE_SYS_SELECT_H 1
+#cmakedefine HAVE_SYS_SOCKET_H 1
+#cmakedefine HAVE_NETINET_IN_H 1
+#cmakedefine HAVE_ARPA_INET_H 1
+#cmakedefine HAVE_NETDB_H 1
+#cmakedefine HAVE_PTHREAD_H 1
+#cmakedefine HAVE_READLINE_H 1
+
+#cmakedefine HAVE_FORK 1
+#cmakedefine HAVE_GETTIMEOFDAY 1
+#cmakedefine HAVE_SELECT 1
+#cmakedefine HAVE_SOCKET 1
+#cmakedefine HAVE_STRERROR 1
+#cmakedefine HAVE_GETHOSTBYNAME 1
+
+#cmakedefine WORDS_BIGENDIAN 1
+
+#cmakedefine SIZEOF_INT @SIZEOF_INT@
+#cmakedefine SIZEOF_LONG @SIZEOF_LONG@
+#cmakedefine SIZEOF_VOIDP @SIZEOF_VOIDP@
+
+#cmakedefine USEBUILTINXDR 1
+#cmakedefine HAVE_TIRPC 1
+#cmakedefine HAVE_RPC 1
+
+#cmakedefine HASSTDLIB 1
+#cmakedefine NEEDSTRINGS 1
+#cmakedefine USESTRERROR 1
+#cmakedefine NEEDENDIAN 1
+#cmakedefine LONGIS64 1
+#cmakedefine HASFORK 1
+#cmakedefine NOWAIT3 1
+#cmakedefine HASREADLINE 1
+#cmakedefine PVM_DEBUG 1
+
+#define PVM_RSH_COMMAND "@PVM_RSH_COMMAND@"
+
+#endif
